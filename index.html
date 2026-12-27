@@ -139,7 +139,9 @@ section{padding:96px 0}
 /* apply */
 .apply{background:var(--peach)}
 .form-box{background:#fff;border-radius:20px;box-shadow:0 0 0 1px var(--line);padding:8px;min-height:240px}
-.form-box iframe{width:100%;height:1500px;border:0;display:block;border-radius:14px}
+.form-box iframe{width:100%;height:2200px;border:0;display:block;border-radius:14px}
+.form-alt{margin:16px 0 0;color:var(--muted);font-size:.95rem}
+@media (max-width:600px){.form-box iframe{height:2500px}}
 .form-fallback{padding:36px 28px;text-align:center}
 .form-fallback p{max-width:52ch;margin:0 auto 22px;color:var(--muted)}
 
@@ -280,8 +282,8 @@ footer .logo{color:#fff}
     <div class="sec-head"><h2 id="h-steps">Başvuru nasıl ilerliyor?</h2></div>
     <ol class="steps">
       <li><h3>Formu doldur</h3><p>Programı, grubu, seviyeni ve hedefini birkaç dakikada yazarsın.</p></li>
-      <li><h3>Sana dönüş yapayım</h3><p>Bilgilerine bakıp seninle iletişime geçerim.</p></li>
-      <li><h3>Birlikte karar verelim</h3><p>Hedefine uygun programı ve grubu konuşuruz, sorularını yanıtlarım.</p></li>
+      <li><h3>Ödeme bağlantısı e-postana gelir</h3><p>Grubunda yer varsa birkaç gün içinde ödeme bağlantısını e-posta ile gönderirim.</p></li>
+      <li><h3>Ödemeyle yerin kesinleşir</h3><p>Ödeme sonrası başlangıç tarihi ve ders bağlantısı e-postana gelir.</p></li>
     </ol>
   </div>
 </section>
@@ -314,15 +316,12 @@ footer .logo{color:#fff}
   <div class="wrap">
     <div class="sec-head">
       <h2 id="h-apply">Başvuru formu</h2>
-      <p>Formu doldurduktan sonra seninle iletişime geçeceğim. Bilgilerin yalnızca başvurunla ilgili iletişim için kullanılır.</p>
+      <p>Formu doldur; seçtiğin grupta yer olup olmadığını kontrol edip ödeme bağlantısını e-postana göndereyim. Bilgilerin yalnızca başvurunla ilgili iletişim için kullanılır.</p>
     </div>
     <div class="form-box" id="form-box">
-      <!-- GOOGLE_FORM_EMBED_URL: Elif formu oluşturunca "Gönder > <> Yerleştir" bağlantısı buraya gelecek -->
-      <div class="form-fallback">
-        <p>Başvuru formu çok yakında burada olacak. Şimdilik Instagram'dan yazabilirsin, programın adını (IELTS, PTE ya da CLUB) göndermen yeterli.</p>
-        <a class="btn" href="https://ig.me/m/linguacode.english" rel="noopener">Instagram'dan yaz</a>
-      </div>
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd5_771FQjTpJdGQtzgZ31jea2uETHCb7ma_GSdSVeQXST0FA/viewform?embedded=true" title="LinguaCode kayıt formu" loading="lazy">Yükleniyor…</iframe>
     </div>
+    <p class="form-alt">Form görünmüyorsa <a href="https://docs.google.com/forms/d/e/1FAIpQLSd5_771FQjTpJdGQtzgZ31jea2uETHCb7ma_GSdSVeQXST0FA/viewform" target="_blank" rel="noopener">buradan yeni sekmede aç</a>. Sorun olursa <a href="https://ig.me/m/linguacode.english" rel="noopener">Instagram'dan yaz</a>.</p>
   </div>
 </section>
 </main>
